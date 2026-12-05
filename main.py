@@ -86,7 +86,12 @@ param_cons = [20.0, (10, 0.47), (20, 0.45), (30, 0.42), (40, 0.39), True]
 param_vanne = [25.0, 0.5, 3, 60, 120]
 
 # Parametres gestion commande electrique thermoplongeur
-# (DT calcul conso en HC, DT calcul conso en HP, Resistance unitaire (Ohms), tension(V) unitaire par résistance)
+#(
+#	DT calcul conso en HC,
+#	DT calcul conso en HP,
+#	Resistance unitaire (Ohms),
+#	Tension(V) unitaire par résistance
+#)
 param_thermop = [25.0, 6.0, 26.0, 225]
 
 # Parametres de fonctionnement
@@ -429,8 +434,8 @@ class  ges_thermoplongeur(object):
 # Calcul du courant disponible pour le chauffage (delestage)
         try:
             self.iinst= int(data_edf['IINST'])
-            ##self.imax= int(data_edf['ISOUSC'])
-            self.imax = 32                      # ----------------- Pour test délesteur en avec abonnement 6kW -------------
+            self.imax= int(data_edf['ISOUSC'])
+            # self.imax = 32                      # ----------------- Pour test délesteur en avec abonnement 6kW -------------
             self.t_encours = self._ges_hchp(TYPE_CPT, TYPE_CONTRAT, data_edf)
             if DEBUG: print("Type tarif : ", self.t_encours)
             self.error = 0
