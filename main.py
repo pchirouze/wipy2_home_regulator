@@ -424,8 +424,8 @@ class  ges_thermoplongeur(object):
 # Calcul du courant disponible pour le chauffage (delestage)
         try:
             self.iinst= int(data_edf['IINST'])
-            ##self.imax= int(data_edf['ISOUSC'])
-            self.imax = 32                      # ----------------- Pour test délesteur en avec abonnement 6kW -------------
+            self.imax= int(data_edf['ISOUSC'])
+            #--self.imax = 32                      # ----------------- Pour test délesteur en avec abonnement 6kW -------------
             self.t_encours = self._ges_hchp(TYPE_CPT, TYPE_CONTRAT, data_edf)
             if DEBUG: print("Type tarif : ", self.t_encours)
             self.error = 0
