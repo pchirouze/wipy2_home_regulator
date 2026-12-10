@@ -8,3 +8,5 @@ pymakr.conf
 .micropy
 .vscode/settings.json
 .gitignore
+.ls_Wipy.sh
+.sync_wipy.sh
