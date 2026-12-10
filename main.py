@@ -29,7 +29,7 @@ import _thread
 import machine
 import onewire
 import pycom
-from machine import RTC, UART, Pin, WDT, PWM
+from machine import RTC, UART, Pin, WDT, PWM, const
 from network import WLAN
 #from PID import PID
 from umqtt import MQTTClient
@@ -49,9 +49,9 @@ ON = const(1)              # Pour activer sorties logiques
 OFF = const(0)
 NBTHERMO = const(4) # Nombre de thermometres OneWire
 TYPE_CPT = 'LINKY'                 # 
-TYPE_CONTRAT = "GESTION_HORAIRE"    # Suite à bug protocole Linky bloquer en contrat base au lieu de HC/HP
+#TYPE_CONTRAT = "GESTION_HORAIRE"    # Suite à bug protocole Linky bloquer en contrat base au lieu de HC/HP
 #TYPE_CONTRAT = 'ZEN_WEEKEND_PLUS'  # Contrat EDF ZEN WEEKEND
-#TYPE_CONTRAT = "HEURES_CREUSES"     # Contrat classique heure creuse
+TYPE_CONTRAT = "HEURES_CREUSES"     # Contrat classique heure creuse
 #jours_hc ={2,5,6}                   # Jours heures creuses 24H contrat ZEN PLUS
 jours_hc= {}                        # Gestion heures creuses par horaires au lieu de "PTEC" Linky
 plage_hc = [2.5, 7.5, 13.5, 16.5]    # Heures creuses autres jours en H decimales
