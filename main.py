@@ -29,7 +29,7 @@ import _thread
 import machine
 import onewire
 import pycom
-from machine import RTC, UART, Pin, WDT, PWM, const
+from machine import RTC, UART, Pin, WDT, PWM
 from network import WLAN
 #from PID import PID
 from umqtt import MQTTClient
